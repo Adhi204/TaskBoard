@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TaskBoard</title>
+
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+
+  <body>
+    <h1>TaskBoard</h1>
+
+    <!-- Create Task -->
+
+    <div class="form-container">
+      <h2>Create Task</h2>
+
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task title" required />
+
+        <input type="text" id="description" placeholder="Task description" />
+
+        <select id="status">
+          <option value="todo">Todo</option>
+
+          <option value="in-progress">In Progress</option>
+
+          <option value="done">Done</option>
+        </select>
+
+        <button type="submit">Create Task</button>
+      </form>
+    </div>
+
+    <!-- Task Board -->
+
+    <div class="board">
+      <!-- Todo -->
+
+      <div class="column">
+        <h2>Todo</h2>
+
+        <div id="todoTasks"></div>
+      </div>
+
+      <!-- In Progress -->
+
+      <div class="column">
+        <h2>In Progress</h2>
+
+        <div id="inProgressTasks"></div>
+      </div>
+
+      <!-- Done -->
+
+      <div class="column">
+        <h2>Done</h2>
+
+        <div id="doneTasks"></div>
+      </div>
+    </div>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
