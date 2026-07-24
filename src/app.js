@@ -1,11 +1,11 @@
-const http = require("http");
+const { createServer } = require("http");
 const handleTaskRoute = require("./routes/taskRoute");
 const { serveStaticFile } = require("./utils/serveStaticFile");
 
 const PORT = 3000;
 
 // Create HTTP server
-const server = http.createServer((req, res) => {
+const server = createServer((req, res) => {
   // Handle task routes
   const taskRouteHandled = handleTaskRoute(req, res);
 
